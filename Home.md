@@ -11,7 +11,7 @@ the industry is looking for an automated solution for sorting the items before t
 |4.|ON what basis?|Color|Constraint|
 |5.|Power consumption|12V,30rpm|Constraint|
 |6.|How many colors?|4 colors|Constraint|
-|7.|Which colors?|Blue,Yellow,Red,Green|
+|7.|Which colors?|Blue,Yellow,Red,Green|constraint|
 |8.|Cost|2000|Constraint|
 |9.|Button sorted per minute|25 per minute|Constraint|
 |10.|Capacity of working|4 hours| Constraint|
