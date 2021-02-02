@@ -1,14 +1,14 @@
 # 1. Problem Definition
 ## Need Statement:
-                 PK Packaging industry, Hubballi is trying to package items with different shapes, sizes and colors. 
-the industry is looking for an automated solution for sorting the items before they are sent for the packaging unit
+PK Packaging industry, Hubballi is trying to package items with different shapes, sizes and colors. 
+The industry is looking for an automated solution for sorting the items before they are sent for the packaging unit.
 ## 1.1 Question and Answers
 |SI.No|Questions|Answers|Objective/function/constraint|
 |-----|---------|-------|-|
 |1.|Domestic or industrial purpose|Domestic|Objective|
 |2.|Reason|Reduce manual work,time saving|Objective|
 |3.|What do you sort?|Buttons|Function|
-|4.|ON what basis?|Color|Constraint|
+|4.|On what basis?|Color|Constraint|
 |5.|Power consumption|12V,30rpm|Constraint|
 |6.|How many colors?|4 colors|Constraint|
 |7.|Which colors?|Blue,Yellow,Red,Green|constraint|
@@ -36,17 +36,17 @@ step 1: Prepare a list of design objectives
 Design a automatic color sorting sorting machine for domestic purpose purpose ,which is able to to accurately sort buttons 
 ,with effective cost,better capacity and consuming a affordable power.
 ### 1.4 Identify constraints
-1. 1.Durable for 4 hours.
-1. 2.Cost must be within 2000
-1. 3.Button sorted per minute is 25.
+1.Durable for 4 hours.
+1.Cost must be within 2000
+1.Button sorted per minute is 25.
 ### Problem definition version 1.2
  Design a automatic color sorting sorting machine for domestic purpose purpose ,which is able to to accurately sort buttons 
 ,with effective cost,better capacity and consuming a affordable power.for 4 hours,it must cost 2000 and the number of buttons sorted are 25.
 ### 1.3 Establish Functions
-1. 1.Sort the buttons based on color.
-1. 2.Detect the color of the button
-1. 3.Hold the buttons
-1. 4.Push the buttons into respective containers
+1.Sort the buttons based on color.
+1.Detect the color of the button
+1.Hold the buttons
+1.Push the buttons into respective containers
 ### Problem definition version 1.3
  Design a automatic color sorting sorting machine for domestic purpose purpose ,which is able to to accurately sort buttons 
 ,with effective cost,better capacity and consuming a affordable power.for 4 hours,it must cost 2000 and the number of buttons sorted are 25.It  must be able to sort the buttons based on colour of the buttons,hold the buttons and push the buttons into respective containers.
@@ -84,9 +84,9 @@ Design a automatic color sorting sorting machine for domestic purpose purpose ,w
 
 
 ## 2.4 Sub Systems Identified
-1. Button Handling
-1. Button Processing
-1. Indication
+1. Button Handling unit
+1. Button Processing unit
+1. Indication unit
 ## 2.5 Establishing Means-Morphological Chart
 |Sl.No|Functions|Mean1|Mean2|Mean3|Mean4|
 |-|--------|------|----|----|----|
