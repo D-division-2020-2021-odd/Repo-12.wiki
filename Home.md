@@ -36,17 +36,17 @@ step 1: Prepare a list of design objectives
 Design a automatic color sorting sorting machine for domestic purpose purpose ,which is able to to accurately sort buttons 
 ,with effective cost,better capacity and consuming a affordable power.
 ### 1.4 Identify constraints
-1.Durable for 4 hours.
-2.Cost must be within 2000
-3.Button sorted per minute is 25.
+1. 1.Durable for 4 hours.
+1. 2.Cost must be within 2000
+1. 3.Button sorted per minute is 25.
 ### Problem definition version 1.2
  Design a automatic color sorting sorting machine for domestic purpose purpose ,which is able to to accurately sort buttons 
 ,with effective cost,better capacity and consuming a affordable power.for 4 hours,it must cost 2000 and the number of buttons sorted are 25.
 ### 1.3 Establish Functions
-1.Sort the buttons based on color.
-2.Detect the color of the button
-3.Hold the buttons
-4.Push the buttons into respective containers
+1. 1.Sort the buttons based on color.
+1. 2.Detect the color of the button
+1. 3.Hold the buttons
+1. 4.Push the buttons into respective containers
 ### Problem definition version 1.3
  Design a automatic color sorting sorting machine for domestic purpose purpose ,which is able to to accurately sort buttons 
 ,with effective cost,better capacity and consuming a affordable power.for 4 hours,it must cost 2000 and the number of buttons sorted are 25.It  must be able to sort the buttons based on colour of the buttons,hold the buttons and push the buttons into respective containers.
