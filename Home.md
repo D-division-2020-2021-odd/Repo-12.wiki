@@ -89,8 +89,16 @@ Design a automatic color sorting sorting machine for domestic purpose purpose ,w
 1. Button Processing
 1. Indication
 ## 2.5 Establishing Means-Morphological Chart
-||Functions|Mean1|Mean2|Mean3|Mean4|
+|Sl.No|Functions|Mean1|Mean2|Mean3|Mean4|
 |-|--------|------|----|----|----|
+|1.|Sense the buttons|||||
+|2.|Store the buttons|||||
+|3.|Put the buttons into sorter|||||
+|4.|Slide the buttons|||||
+|5.|Process the buttons|||||
+|6.|Move the buttons into their respective containers|||||
+|7.|Beeps after sorting certain amount of buttons|||||
+|8.|Set a number of buttons to be sorted|||||
 
 
 
