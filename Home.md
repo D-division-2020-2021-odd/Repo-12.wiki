@@ -79,7 +79,6 @@ Design a automatic color sorting sorting machine for domestic purpose purpose ,w
 
 
 
-https://github.com/D-division-2020-2021-odd/Repo-12/blob/main/tcs3200-tcs230-color-sensor-800x800.jpg?raw=true
 
 
 
