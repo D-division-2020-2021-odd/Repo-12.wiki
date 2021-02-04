@@ -5,16 +5,13 @@ The industry is looking for an automated solution for sorting the items before t
 ## 1.1 Question and Answers
 |SI.No|Questions|Answers|Objective/function/constraint|
 |-----|---------|-------|-|
-|1.|Domestic or industrial purpose|Domestic|Objective|
-|2.|Reason|Reduce manual work,time saving|Objective|
+|1.|For what purpose is it used?|Domestic purpose|Objective|
+|2.|What's the main reason for sorting?|Reduce manual work,time saving|Objective|
 |3.|What do you sort?|Buttons|Function|
-|4.|On what basis?|Color|Constraint|
-|5.|Power consumption|12V,30rpm|Constraint|
-|6.|How many colors?|4 colors|Constraint|
-|7.|Which colors?|Blue,Yellow,Red,Green|constraint|
+|4.|On what basis does it sort?|Color|Constraint|
+|6.|How many colors do you sort?|4 colors|Constraint|
+|7.|Which colors do you sort?|Blue,Yellow,Red,Green|Constraint|
 |8.|Cost|2000|Constraint|
-|9.|Button sorted per minute|25 per minute|Constraint|
-|10.|Capacity of working|4 hours| Constraint|
 ### 1.2 Obtain the information through basic survey and customer interaction and arrive at requirements.
 |sl.No|Observation and from lit survey|Requirments|
 |-----|------|--|
