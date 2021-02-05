@@ -14,9 +14,12 @@ The industry is looking for an automated solution for sorting the items before t
 |7.|How many colours machine should sort?| four colours|Constraint|
 |8.|What should be the budget of the machine?|Rs.2000|Constraint|
 |9.|Any four specific colours? |Blue, yellow, red, green|
-|10.|
+|10.|Machine should be fixed or portable?|The machine Should be protable|Objective|
+|11.|What Should be maximum weight of machine?|Less than 2.5kg|constraint|
+|12.|what other features are expected?|machine should beep after particular buttons get sorted|Function|
+
  ### 1.2 Obtain the information through basic survey and customer interaction and arrive at requirements.
-|sl.No|Observation and from lit survey|Requirments|
+|sl.No|Observation from lit. survey|Requirments|
 |-----|------|--|
 |1.|How many colours|4|
 |2.|Cost|2000|
