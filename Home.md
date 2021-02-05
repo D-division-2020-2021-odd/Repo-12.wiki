@@ -33,14 +33,15 @@ step 1: Prepare a list of design objectives
 |3.|It should sort four colours|
 |4.|Machine should be user friendly|
 ### Problem definition version 1.1
-Design a semi automatic sorting machine, which should be able to sort the beeds based on its colour and machine should be able to sort four colours .The machine should be able user friendly
+Design a semi automatic sorting machine, which should be able to sort the beads based on its color and machine should be able to sort four colors .The machine should be able user friendly
 ### 1.4 Identify constraint
 |SI.No|Constraints|
-|1.|The cost of machine be Rs.2000|
-|2.|
+|1.|The cost of machine be should be within Rs.2000|
+|2.|Machine should be lessed weight|
+|3.|Machine should sort one button at a time|
+|4.|Machine should work for 3hours continuously|
 ### Problem definition version 1.2
- Design a automatic color sorting sorting machine for domestic purpose purpose ,which is able to to accurately sort buttons 
-,with effective cost,better capacity and consuming a affordable power.for 4 hours,it must cost 2000 and the number of buttons sorted are 25.
+Design a semi automatic sorting machine, which should be able to sort the beads based on its color and machine should be able to sort four colors machine should be user friendly and the cost of machine should not exceed Rs-2000.The machine weight should be very less ,so that it is able to carry Machi
 ### 1.3 Establish Functions
 1.Sort the buttons based on color.
 1.Detect the color of the button
