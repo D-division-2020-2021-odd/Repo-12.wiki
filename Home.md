@@ -5,20 +5,23 @@ The industry is looking for an automated solution for sorting the items before t
 ## 1.1 Question and Answers
 |SI.No|Questions|Answers|Objective/function/constraint|
 |-----|---------|-------|-|
-|1.|For what purpose is it used?|Domestic purpose|Objective|
-|2.|What's the main reason for sorting?|Reduce manual work,time saving|Objective|
-|3.|What do you sort?|Buttons|Function|
-|4.|On what basis does it sort?|Color|Constraint|
-|6.|How many colors do you sort?|4 colors|Constraint|
-|7.|Which colors do you sort?|Blue,Yellow,Red,Green|Constraint|
-|8.|Cost|2000|Constraint|
-### 1.2 Obtain the information through basic survey and customer interaction and arrive at requirements.
+|1.|which type of machine is required? |sorting machine|Objective|
+|2.|machine should me automatic or semi automatic?| it should be semi automatic|Objective|
+|3.|On what bases machine should sort the things?|based on colour|Function|
+|4.|What is the purpose of this machine?|To reduce manual work|objective|
+|5.|What should be sorted?|buttons|Constraint|
+|6.||What should be size of the button|16 lignes (10.16mm)|Constraint|
+|7.|How many colours machine should sort?| four colours|Constraint|
+|8.|What should be the budget of the machine?|Rs.2000|Constraint|
+|9.|Any four specific colours? |Blue, yellow, red, green|
+|10.|
+|### 1.2 Obtain the information through basic survey and customer interaction and arrive at requirements.
 |sl.No|Observation and from lit survey|Requirments|
 |-----|------|--|
-|1.|Number of operations|4|
+|1.|How many colours|4|
 |2.|Cost|2000|
-|3.|Number of buttons sorted|25|
-|4.|Material used|Light weight and non toxic|
+|3.|Size of the button|16lignes (10.16mm)|
+|4.|Efficiency of working|4 hours|
 |5.|Power consumption|12V,30rpm|
 ## Identify client's objectives
 step 1: Prepare a list of design objectives
