@@ -4,44 +4,40 @@ PK Packaging industry, Hubballi is trying to package items with different shapes
 The industry is looking for an automated solution for sorting the items before they are sent for the packaging unit.
 ## 1.1 Question and Answers
 |SI.No|Questions|Answers|Objective/function/constraint|
-|-|---------|-------|-|
-|1.|which type of machine is required? |sorting machine|Objective|
-|2.|machine should me automatic or semi automatic?| it should be semi automatic|Objective|
-|3.|On what bases machine should sort the things?|based on colour|Function|
-|4.|What is the purpose of this machine?|To reduce manual work|objective|
-|5.|What should be sorted?|buttons|Constraint|
-|6.|What should be size of the button|16 lignes (10.16mm)|Constraint|
-|7.|How many colours machine should sort?| four colours|Constraint|
+|-|---------|-------|--|
+|1.|machine should me automatic or semi automatic?| it should be semi automatic|Objective|
+|2.|which type of machine is required?|Automatic sorting machine|objective|
+|3.|On what bases machine should sort the things?|based on colour|Objective|
+|4.|What should be sorted?|Beads|Constraint|
+|5.|What should be size of the beads|12mm|Constraint|
+|6.|Is Machine need to sort all the colours?|No |Objective|
+|7.|How many colours machine should sort?|four colours|Constraint|
 |8.|What should be the budget of the machine?|Rs.2000|Constraint|
-|9.|Any four specific colours? |Blue, yellow, red, green|
-|10.|Machine should be fixed or portable?|The machine Should be protable|Objective|
-|11.|What Should be maximum weight of machine?|Less than 2.5kg|constraint|
-|12.|what other features are expected?|machine should beep after particular buttons get sorted|Function|
-
+|9.|Machine should be fixed or portable?|The machine Should be protable|Objective|
+|10.|What Should be maximum weight of machine?|Less than 2.5kg|constraint|
+|11.|what other features are expected?|machine should beep after particular buttons get sorted|Function|
+|12.|Machine should detect the colours?|Yes|Function |
+|13.|Wheather it should detect the button?|Yes|Function|
  ### 1.2 Obtain the information through basic survey and customer interaction and arrive at requirements.
 |sl.No|Observation from lit. survey|Requirments|
 |-----|------|--|
 |1.|How many colours|4|
 |2.|Cost|2000|
-|3.|Size of the button|16lignes (10.16mm)|
-|4.|Efficiency of working|4 hours|
-|5.|Power consumption|12V,30rpm|
+|3.|Size of the beads|10.16mm|
 ## Identify client's objectives
 step 1: Prepare a list of design objectives
 |sl No|Objectives|
 |---|------|
-|1.|Machine is required for domestic purpose|
-|2.|Effective cost|
-|3.|Efficient sorting|
-|4.|Better capacity|
-|5.|Less power consumption|
+|1.|Machine should be semi-automatic|
+|2.|It should sort based on colour|
+|3.|It should sort four colours|
+|4.|Machine should be user friendly|
 ### Problem definition version 1.1
-Design a automatic color sorting sorting machine for domestic purpose purpose ,which is able to to accurately sort buttons 
-,with effective cost,better capacity and consuming a affordable power.
-### 1.4 Identify constraints
-1.Durable for 4 hours.
-1.Cost must be within 2000
-1.Button sorted per minute is 25.
+Design a semi automatic sorting machine, which should be able to sort the beeds based on its colour and machine should be able to sort four colours .The machine should be able user friendly
+### 1.4 Identify constraint
+|SI.No|Constraints|
+|1.|The cost of machine be Rs.2000|
+|2.|
 ### Problem definition version 1.2
  Design a automatic color sorting sorting machine for domestic purpose purpose ,which is able to to accurately sort buttons 
 ,with effective cost,better capacity and consuming a affordable power.for 4 hours,it must cost 2000 and the number of buttons sorted are 25.
