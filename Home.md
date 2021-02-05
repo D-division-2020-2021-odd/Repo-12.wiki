@@ -4,7 +4,7 @@ PK Packaging industry, Hubballi is trying to package items with different shapes
 The industry is looking for an automated solution for sorting the items before they are sent for the packaging unit.
 ## 1.1 Question and Answers
 |SI.No|Questions|Answers|Objective/function/constraint|
-|-----|---------|-------|-|
+|-|---------|-------|-|
 |1.|which type of machine is required? |sorting machine|Objective|
 |2.|machine should me automatic or semi automatic?| it should be semi automatic|Objective|
 |3.|On what bases machine should sort the things?|based on colour|Function|
