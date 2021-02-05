@@ -10,12 +10,12 @@ The industry is looking for an automated solution for sorting the items before t
 |3.|On what bases machine should sort the things?|based on colour|Function|
 |4.|What is the purpose of this machine?|To reduce manual work|objective|
 |5.|What should be sorted?|buttons|Constraint|
-|6.||What should be size of the button|16 lignes (10.16mm)|Constraint|
+|6.|What should be size of the button|16 lignes (10.16mm)|Constraint|
 |7.|How many colours machine should sort?| four colours|Constraint|
 |8.|What should be the budget of the machine?|Rs.2000|Constraint|
 |9.|Any four specific colours? |Blue, yellow, red, green|
 |10.|
-|### 1.2 Obtain the information through basic survey and customer interaction and arrive at requirements.
+ ### 1.2 Obtain the information through basic survey and customer interaction and arrive at requirements.
 |sl.No|Observation and from lit survey|Requirments|
 |-----|------|--|
 |1.|How many colours|4|
