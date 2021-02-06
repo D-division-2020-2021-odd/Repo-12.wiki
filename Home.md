@@ -63,26 +63,15 @@ Design a semi automatic sorting machine, which should be able to sort the beads 
 ,with effective cost,better capacity and consuming a affordable power.for 4 hours,it must cost 2000 and the number of buttons sorted are 25.It  must be able to sort the buttons based on colour of the buttons,hold the buttons and push the buttons into respective containers.
 ### 2.Conceptual design and product architecture
 ## 2.1 Establish functions
- 1. Store the buttons
-1. Process the buttons
-1. Sense the buttons
-1. Move the buttons to their respective containers
-1. Beeps after sorting 25 buttons 
-1. Put buttons into the sorter
-1. Model must be able to switch on or off
-1. Process the buttons
-1. Putting the buttons into container
-1. Slide the buttons
-## 2.2 Function tree
-
-
-
-
-
-
-
-
-## 2.3 Function Clustering
+ 1.Hold the beads
+1. Sense the beads
+1. Move the beads to their respective containers
+1. Beeps after process completion
+1. Put beads into the sorter
+1. Putting the beads into container
+1. Slide the beads
+1.Indicates after each bead sorted
+1.
 
 
 
@@ -93,23 +82,16 @@ Design a semi automatic sorting machine, which should be able to sort the beads 
 
 
 
-## 2.4 Sub Systems Identified
-1. Button Handling unit
-1. Button Processing unit
-1. Indication unit
-## 2.5 Establishing Means-Morphological Chart
-|Sl.No|Functions|Mean1|Mean2|Mean3|Mean4|
-|-|--------|------|----|----|----|
-|1.|Sense the buttons|||||
-|2.|Store the buttons|||||
-|3.|Put the buttons into sorter|||||
-|4.|Slide the buttons|||||
-|5.|Process the buttons|||||
-|6.|Move the buttons into their respective containers|||||
-|7.|Beeps after sorting certain amount of buttons|||||
-|8.|Set a number of buttons to be sorted|||||
 
 
+
+
+
+
+
+
+
+ 
 
 
 
