@@ -32,18 +32,6 @@
 1. Beads Handling unit
 1. Sorting unit
 1. Indication unit
-## 2.5 Establishing Means-Morphological Chart
-|Sl.No|Functions|Mean1|Mean2|Mean3|Mean4|
-|-|--------|------|----|----|----|
-|1.|Sense the beads|||||
-|2.|Hold the beads|||||
-|3.|Move the beads into sorter|||||
-|4.|Slide the beads|||||
-|5.|Process the beads|||||
-|6.|Move the beads into their respective containers|||||
-|7.|Beeps after sorting certain amount of beads|||||
-|8.|Set a number of beads to be sorted|||||
-
 
 
 
