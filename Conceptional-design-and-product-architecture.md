@@ -32,8 +32,14 @@
 1. Beads Handling unit
 1. Sorting unit
 1. Indication unit
+## Establishing means-Morphological chart
 
 
+##2.6 Concept generation
+2.6.1
+
+
+https://github.com/D-division-2020-2021-odd/Repo-12/blob/main/20210207_175041.jpg?raw=true
 
 
 
