@@ -41,6 +41,9 @@
 
 ![](https://github.com/D-division-2020-2021-odd/Repo-12/blob/main/20210207_175041.jpg?raw=true)
 
+### 2.6.2 Concept 2
+![](https://github.com/D-division-2020-2021-odd/Repo-12/blob/main/20210207_175551.jpg?raw=true)
+
 
 
 
