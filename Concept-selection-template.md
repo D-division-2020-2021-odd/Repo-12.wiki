@@ -26,24 +26,27 @@ The Best Concept Selected is _____________________
 |-|-|-|-|
 | |Safety|||
 | |Ease of use |||
-| |Portability|||
+|1. |Portability|||
 | |Use of standard parts |||
 | |Cost |||
 |-|-|-|-|
 | |Safety|||
 | |Ease of use|||
-| |Portability|||
+|2. |Portability|||
 | |Use of standard parts|||
 | |Cost|||
 |-|-|-|-|
 | |Safety|||
 ||Ease of use |||
-|| Portability|||
+|3.| Portability|||
 ||Use of standard parts |||
 ||Cost|||
 |-|-|-|-|
 ||Safety|||
 ||Ease of use ||| 
-||Portability||| 
+|4.|Portability|||
+||Use of standard Parts |||
+||Cost|||
+ 
 ||Use of standard parts||| 
 ||Cost|||
