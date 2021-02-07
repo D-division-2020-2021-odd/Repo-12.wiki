@@ -45,6 +45,8 @@ The Best Concept Selected is _____________________
 ||Safety|||
 ||Ease of use ||| 
 |4.|Portability|||
+||Use of Standard parts|||
+||Cost|||
 
  
 ||Use of standard parts||| 
