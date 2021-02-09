@@ -28,11 +28,13 @@
 
 
 
+
 ## 2.4 Sub Systems Identified
 1. Beads Handling unit
 1. Sorting unit
 1. Indication unit
 ## Establishing means-Morphological chart
+![](https://github.com/D-division-2020-2021-odd/Repo-12/blob/main/morph.png?raw=true)
 
 
 ### 2.6 Concept generation
