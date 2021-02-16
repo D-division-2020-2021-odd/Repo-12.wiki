@@ -56,14 +56,14 @@ Design a semi automatic sorting
  machine, which should be able to sort the beads based on its color and machine should be able to sort four colors .The machine should be user friendly. The cost of machine should me Rs 2000.The machine weight should be less than 2kg .The machine should be able to sort one bead at a time, the size of the bead be 12mm. Machine should have a container to hold all the beads. Machine should able to sort 4 colors respective containers
 ### 2.Conceptual design and product architecture
 ## 2.1 Establish functions
- 1.Hold the beads
-1. Sense the beads
-1. Move the beads to their
-1. Beeps after process completion
-1. Put beads into the sorter
-1. Putting the beads into container
-1. Slide the beads
-1. Indicates after each bead sorted
+ 1. Hold the beads
+ 2. Sense the beads
+ 3.  Move the beads to their
+ 4. Beeps after process completion
+ 5. Put beads into the sorter
+ 6. Putting the beads into container
+ 7. Slide the beads
+ 8. Indicates after each bead sorted
 
 ### Problem definition version 1.3
 Design a semi automatic sorting
