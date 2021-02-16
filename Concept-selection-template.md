@@ -8,16 +8,16 @@
 |Cost||
 
 ### PUGH Chart
-| Objectives| Weightage| Design 1|Design 2| Design 3| Design 4|
-|-|-|-|-|-|-|
-|Safety| |||||
-|Ease of use||||||
-|Portability||||||
-|Use of standard parts||||||
-|Cost||||||
-|+Score||||||
-|-Score||||||
-|Total||||||
+| Objectives| Weightage| Design 1|Design 2| Design 3|
+|-|-|-|-|-|
+|Safety| ||||
+|Ease of use|||||
+|Portability|||||
+|Use of standard parts|||||
+|Cost|||||
+|+Score|||||
+|-Score|||||
+|Total|||||
 
 The Best Concept Selected is _____________________
 
