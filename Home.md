@@ -46,11 +46,11 @@ Step 1:Prepare alist of design constraints
 |SI.No|Constraints|
 |--|--|
 |1.|It must sort beads|
-|1.|The cost of machine be should be within Rs.2000|
-|2.|Machine should be less than 2 kg |
-|3.|Machine should sort one button at a time|
-|4.|Size of beads is 12mm|
-|5.|It must sort 4 colors|
+|2.|The cost of machine be should be within Rs.2000|
+|3.|Machine should be less than 2 kg |
+|4.|Machine should sort one button at a time|
+|5.|Size of beads is 12mm|
+|6.|It must sort 4 colors|
 ### Problem definition version 1.2
 Design a semi automatic sorting
  machine, which should be able to sort the beads based on its color and machine should be able to sort four colors .The machine should be user friendly. The cost of machine should me Rs 2000.The machine weight should be less than 2kg .The machine should be able to sort one bead at a time, the size of the bead be 12mm. Machine should have a container to hold all the beads. Machine should able to sort 4 colors respective containers
