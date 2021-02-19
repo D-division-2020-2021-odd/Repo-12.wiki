@@ -1,20 +1,20 @@
 ###  Assign Weightage for Stated Objects 
 | Objectives|  Weightage|
 |-|-|
-|Safety ||
-|Ease of use||
-|Portability||
-|Use of standard parts||
-|Cost||
+|Safety |8|
+|Ease of use|9|
+|Portability|8|
+|Use of standard parts|7|
+|Cost|8|
 
 ### PUGH Chart
 | Objectives| Weightage| Design 1|Design 2| Design 3|
 |-|-|-|-|-|
-|Safety| ||||
-|Ease of use|||||
-|Portability|||||
-|Use of standard parts|||||
-|Cost|||||
+|Safety|8 ||||
+|Ease of use|9||||
+|Portability|8||||
+|Use of standard parts|7||||
+|Cost|8||||
 |+Score|||||
 |-Score|||||
 |Total|||||
