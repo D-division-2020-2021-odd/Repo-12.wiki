@@ -20,39 +20,20 @@
 |Total||-18|6|-27|
 
 The Best Concept Selected is Design 2 
-***
 
 
 
 
 
-### Justification:
+
+### Justification: 
 |Design Idea No |Objective |Score Given| Justification |
 |-|-|-|-|
-| |Safety|||
-| |Ease of use |||
-|1. |Portability|||
-| |Use of standard parts |||
-| |Cost |||
-|-|-|-|-|
-| |Safety|8||
-| |Ease of use9|||
-|2. |Portability|8||
-| |Use of standard parts|7||
-| |Cost|8||
-|-|-|-|-|
-| |Safety|||
-||Ease of use |||
-|3.| Portability|||
-||Use of standard parts |||
-||Cost|||
-|-|-|-|-|
-||Safety|||
-||Ease of use ||| 
-|4.|Portability|||
-||Use of Standard parts|||
-||Cost|||
+| |Safety|8|It is safer for use|
+| |Ease of use |9|Gives convenient and efficient output |
+|2. |Portability|8|As it is lighter in weight, hence easily portable|
+| |Use of standard parts |7|High power consuming products aren't used|
+| |Cost |9|It is budget friendly|
+
 
  
-||Use of standard parts||| 
-||Cost|||
