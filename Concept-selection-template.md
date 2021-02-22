@@ -37,6 +37,6 @@ The Best Concept Selected is Design 2
 
 ### FLOWCHART
 
-
+![](https://github.com/D-division-2020-2021-odd/Repo-12/blob/main/20210223_013401.jpg?raw=true)
 
  
