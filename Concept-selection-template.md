@@ -35,5 +35,8 @@ The Best Concept Selected is Design 2
 | |Use of standard parts |7|High power consuming products aren't used|
 | |Cost |9|It is budget friendly|
 
+### FLOWCHART
+
+
 
  
