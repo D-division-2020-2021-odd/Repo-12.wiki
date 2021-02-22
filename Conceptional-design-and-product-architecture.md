@@ -34,6 +34,7 @@
 ### 2.6.3 Concept 3
 ![](https://github.com/D-division-2020-2021-odd/Repo-12/blob/main/concept.jpg?raw=true)
 ### 2.6.4 Concept 4
+![](https://github.com/D-division-2020-2021-odd/Repo-12/blob/main/20210223_011319.jpg?raw=true)
 
 
 
