@@ -5,22 +5,22 @@ The industry is looking for an automated solution for sorting the items before t
 ## 1.1 Question and Answers
 |SI.No|Questions|Answers|Objective/function/constraint|
 |-|---------|-------|--|
-|1.|Machine should be automatic or semi automatic?| it should be semi automatic|Objective|
-|2.|which type of machine is required?|Automatic sorting machine|objective|
-|3.|On what bases machine should sort the things?|based on colour|Objective|
+|1.|Machine should be automatic or semi automatic?| It should be semi automatic|Objective|
+|2.|which type of machine is required?|Automatic sorting machine|Objective|
+|3.|On what bases machine should sort the things?|Based on colour|Objective|
 |4.|What should be sorted?|Beads|Constraint|
 |5.|What should be size of the beads|12mm|Constraint|
 |6.|Is Machine need to sort all the colours?|No |Objective|
 |7.|How many colours machine should sort?|four colours|Constraint|
 |8.|What should be the budget of the machine?|Rs.2000|Constraint|
 |9.|Machine should be fixed or portable?|The machine Should be protable|Objective|
-|10.|What Should be maximum weight of machine?|Less than 2.5kg|constraint|
-|11.|What other features are expected?|machine should beep after particular buttons get sorted|Function|
+|10.|What Should be maximum weight of machine?|Less than 2.5kg|Constraint|
+|11.|What other features are expected?|Machine should beep after particular buttons get sorted|Function|
 |12.|Machine should detect the colours?|Yes,The machine should detect the Colour|Function |
 |13.|Wheather it should detect the beads?|Yes,The machine should detect beads|Function|
-|14.|Should the machine hold the beads?|Yes, it should hold the beads|function|
-|15.|Should the machine have a container ?|Yes, it should have a container|constraint|
-|16.|Should the machine sense beads?|Yes, it should sense.|function|
+|14.|Should the machine hold the beads?|Yes, it should hold the beads|Function|
+|15.|Should the machine have a container ?|Yes, it should have a container|Constraint|
+|16.|Should the machine sense beads?|Yes, it should sense.|Function|
 |17.| Should the machine indicate the process completion?|Yes,it should indicate|Function|
 |18.|Should the machine indicate after particular time interval?|Yes,it must indicate|Function|
  ### 1.2 Obtain the information through basic survey and customer interaction and arrive at requirements.
