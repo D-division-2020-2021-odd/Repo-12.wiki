@@ -55,10 +55,16 @@ Servo implies an error sensing feedback control which is utilized to correct the
 
 The servo motor is an assembly of four things: a normal DC motor, a gear reduction unit, a position-sensing device, and a control circuit. The DC motor is connected with a gear mechanism that provides feedback to a position sensor which is mostly a potentiometer. From the gearbox, the output of the motor is delivered via servo spline to the servo arm. For standard servo motors, the gear is normally made up of plastic whereas, for high power servos, the gear is made up of metal.
 ![](https://github.com/D-division-2020-2021-odd/Repo-12/blob/main/servo%20motor.jpg?raw=true)
+### Jumper wires
+
+jump wire (also known as jumper, jumper wire, jumper cable, DuPont wire or cable) is an electrical wire, or group of them in a cable, with a connector or pin at each end (or sometimes without them – simply "tinned"), which is normally used to interconnect the components of a breadboard or other prototype or test circuit, internally or with other equipment or components, without soldering.
+
+Individual jump wires are fitted by inserting their "end connectors" into the slots provided in a breadboard, the header connector of a circuit board, or a piece of test equipment
 
 ### Breadboard
 Breadboard is a solderless device for temporary prototype with electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate. The breadboard has strips of metal underneath the board and connect the holes on the top of the board. The metal strips are laid out as shown below. Note that the top and bottom rows of holes are connected horizontally and split in the middle while the remaining holes are connected vertically.
 ![](https://github.com/D-division-2020-2021-odd/Repo-12/blob/main/breadboard.jpg?raw=true)
+
 
 
 
