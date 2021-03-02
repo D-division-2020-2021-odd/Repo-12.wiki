@@ -3,6 +3,8 @@
 
 As the name suggests, color sorting is simply to sort the things according to their color. It can be easily done by seeing it but when there are too many things to be sorted and it is a repetitive task then automatic color sorting machines are very useful.  These machines have color sensor to sense the color of any objects and after detecting the color servo motor grab the thing and put it into respective box. They can be used in different application areas where color identification, color distinction and color sorting is important. Some of the application areas include Agriculture Industry (Grain Sorting on the basis of color), Food Industry, Diamond and Mining Industry, Recycling etc. The applications are not limited to this and can be further applied to different industries.
 
+![](https://github.com/D-division-2020-2021-odd/Repo-12/blob/main/color%20sorter.jpg?raw=true)
+
 Most popular sensor for detecting the colors is TCS3200 color sensor. We previously used TCS3200 sensor with Arduino to get the RGB component (Red, Green, Blue) of any color and also interfaced it with Raspberry Pi for detecting the color of any object.
 Here in this tutorial we will make a color sorting machine using a color sensor TCS3200, some servo motors and Arduino board. This tutorial will include the sorting of colored balls and keeping them in the relevant color box. The box will be in the fixed position and the servo motor will be used to move the sorter hand to keep the ball in the relevant box.
 
@@ -12,6 +14,34 @@ Components Required
 1. Servo Motors
 1. Jumpers
 1. Breadboard
+### Arduino Uno
+
+The Arduino Uno is a microcontroller board based on the ATmega328 (datasheet). It has 14 digital
+input/output pins (of which 6 can be used as PWM outputs), 6 analog inputs, a 16 MHz crystal oscillator, a
+USB connection, a power jack, an ICSP header, and a reset button. It contains everything needed to support
+the microcontroller; simply connect it to a computer with a USB cable or power it with a AC-to-DC adapter or
+battery to get started.
+The Uno differs from all preceding boards in that it does not use the FTDI USB-to-serial driver chip. Instead,
+it features the Atmega8U2 programmed as a USB-to-serial converter.
+"Uno" means "One" in Italian and is named to mark the upcoming release of Arduino 1.0. The Uno and
+version 1.0 will be the reference versions of Arduino, moving forward. The Uno is the latest in a series of
+USB Arduino boards, and the reference model for the Arduino platform; for a comparison with previous
+versions, see the index of Arduino boards.
+Techinal Specifications
+Microcontroller ATmega328
+Operating Voltage 5V
+Supply Voltage (recommended) 7-12V
+Maximum supply voltage (not recommended) 20V
+Digital I/O Pins 14 (of which 6 provide PWM output)
+Analog Input Pins 6
+DC Current per I/O Pin 40 mA
+DC Current for 3.3V Pin 50 mA
+Flash Memory 32 KB (ATmega328) of which 0.5 KB used by bootloader
+SRAM 2 KB (ATmega328)
+EEPROM 1 KB (ATmega328)
+Clock Speed 16 MHz
+cs3200
+
 
 
 ## Information sources 
