@@ -49,6 +49,10 @@ This Arduino compatible TCS3200 color sensor module consist of a TAOS TCS3200 RG
 TCS3200 Color Sensor Chip
 
 The TCS3200 chip consist of an 8 x 8 array of photodiodes. Each photodiode have either a red, green, or blue filter, or no filter. The filters of each color are distributed evenly throughout the array to eliminate location bias among the colors. Internal circuits includes an oscillator which produces a square-wave output whose frequency is proportional to the intensity of the chosen color.
+### Servo motors
+Servo implies an error sensing feedback control which is utilized to correct the performance of a system. It also requires a generally sophisticated controller, often a dedicated module designed particularly for use with servomotors. Servo motors are DC motors that allow for precise control of the angular position. They are DC motors whose speed is slowly lowered by the gears. The servo motors usually have a revolution cut off from 90° to 180°. A few servo motors also have a revolution cutoff of 360° or more. But servo motors do not rotate constantly. Their rotation is limited between the fixed angles.
+
+The servo motor is an assembly of four things: a normal DC motor, a gear reduction unit, a position-sensing device, and a control circuit. The DC motor is connected with a gear mechanism that provides feedback to a position sensor which is mostly a potentiometer. From the gearbox, the output of the motor is delivered via servo spline to the servo arm. For standard servo motors, the gear is normally made up of plastic whereas, for high power servos, the gear is made up of metal
 
 
 
