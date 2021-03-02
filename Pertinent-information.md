@@ -58,6 +58,7 @@ The servo motor is an assembly of four things: a normal DC motor, a gear reducti
 
 ### Breadboard
 Breadboard is a solderless device for temporary prototype with electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate. The breadboard has strips of metal underneath the board and connect the holes on the top of the board. The metal strips are laid out as shown below. Note that the top and bottom rows of holes are connected horizontally and split in the middle while the remaining holes are connected vertically.
+![](https://github.com/D-division-2020-2021-odd/Repo-12/blob/main/breadboard.jpg?raw=true)
 
 
 
