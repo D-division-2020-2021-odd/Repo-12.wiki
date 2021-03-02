@@ -56,6 +56,8 @@ Servo implies an error sensing feedback control which is utilized to correct the
 The servo motor is an assembly of four things: a normal DC motor, a gear reduction unit, a position-sensing device, and a control circuit. The DC motor is connected with a gear mechanism that provides feedback to a position sensor which is mostly a potentiometer. From the gearbox, the output of the motor is delivered via servo spline to the servo arm. For standard servo motors, the gear is normally made up of plastic whereas, for high power servos, the gear is made up of metal.
 ![](https://github.com/D-division-2020-2021-odd/Repo-12/blob/main/servo%20motor.jpg?raw=true)
 
+### 
+
 
 
 ## Information sources 
